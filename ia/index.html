@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toppings de pizza preferidos (%), total y por género</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 32px; background: #fafafa; color: #222; }
+  .card { max-width: 1200px; margin: 0 auto; background: #fff; border-radius: 12px; padding: 24px 28px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  p { margin: 0 0 20px; color: #666; font-size: 14px; }
+  .wrap { position: relative; height: 520px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Toppings de pizza preferidos (%), total y por género</h1>
+  <p>Ordenados por el total. Los valores son porcentajes de cada grupo.</p>
+  <div class="wrap"><canvas id="chart"></canvas></div>
+</div>
+<script>
+const labels = ["Mushrooms","Onion","Ham","Peppers","Chicken","Pepperoni","Tomato","Bacon","Pineapple","Sweetcorn","Beef","Olives","Chillies","Jalapenos","Spinach","Pork","Tuna","Anchovies","Something else"];
+new Chart(document.getElementById("chart"), {
+  type: "bar",
+  data: {
+    labels,
+    datasets: [
+      { label: "Total",  data: [65,62,61,60,56,56,51,49,42,42,36,33,31,30,26,25,22,18,11], backgroundColor: "#8a8f98" },
+      { label: "Male",   data: [63,62,66,63,60,66,49,56,40,38,47,33,42,39,20,34,23,21,12], backgroundColor: "#2f6fdb" },
+      { label: "Female", data: [68,63,56,57,52,46,54,43,44,46,26,32,22,21,32,17,21,15,10], backgroundColor: "#e0782f" }
+    ]
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: { position: "top" },
+      tooltip: { callbacks: { label: c => `${c.dataset.label}: ${c.parsed.y}%` } }
+    },
+    scales: {
+      y: { beginAtZero: true, max: 75, title: { display: true, text: "%" }, grid: { color: "#eee" } },
+      x: { grid: { display: false }, ticks: { maxRotation: 45, minRotation: 45 } }
+    }
+  }
+});
+</script>
+</body>
+</html>
