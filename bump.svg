@@ -51,36 +51,6 @@
      y="0"
      fill="#FFFFFF"
      id="background" />
-  <text
-     x="209.13901"
-     y="250.48172"
-     text-anchor="middle"
-     alignment-baseline="middle"
-     style="font-weight:bold;font-size:14.6771px;font-family:Arial, sans-serif;fill:#000000;stroke-width:1.46771"
-     id="text23-7"
-     transform="scale(1.1213811,0.8917575)"><tspan
-       style="fill:#fdfdfd;fill-opacity:1"
-       id="tspan28-1">Vinyl</tspan></text>
-  <text
-     x="199.32967"
-     y="225.81134"
-     text-anchor="middle"
-     alignment-baseline="middle"
-     style="font-weight:bold;font-size:14.6771px;font-family:Arial, sans-serif;fill:#000000;stroke-width:1.46771"
-     id="text23-8"
-     transform="scale(1.1213811,0.8917575)"><tspan
-       style="fill:#fdfdfd;fill-opacity:1"
-       id="tspan28-2">Vinyl</tspan></text>
-  <text
-     x="210.03076"
-     y="239.26791"
-     text-anchor="middle"
-     alignment-baseline="middle"
-     style="font-weight:bold;font-size:14.6771px;font-family:Arial, sans-serif;fill:#000000;stroke-width:1.46771"
-     id="text23-5"
-     transform="scale(1.1213811,0.8917575)"><tspan
-       style="fill:#fdfdfd;fill-opacity:1"
-       id="tspan28-5">Vinyl</tspan></text>
   <g
      id="viz">
     <g
@@ -296,63 +266,12 @@
            id="text17">Revenues in millions</text>
         <g
            id="labels">
-          <text
-             x="290.1037"
-             y="164.76581"
-             text-anchor="middle"
-             alignment-baseline="middle"
-             style="font-weight:bold;font-size:10px;font-family:Arial, sans-serif;white-space:pre;inline-size:28.3365;fill:#000000"
-             id="text18"
-             transform="matrix(1.5718347,0,0,1.6265996,-211.04559,-67.289204)"
-             xml:space="preserve"><tspan
-               x="290.1037"
-               y="164.76581"
-               id="tspan4"><tspan
-                 dx="0 5.3662109 5.5615234 6.1083984 5.5615234 7.2216797 5.5615234 5.5615234"
-                 id="tspan3">TapeReve</tspan></tspan></text>
-          <text
-             x="416.15515"
-             y="155.31795"
-             text-anchor="middle"
-             alignment-baseline="middle"
-             style="font-weight:bold;font-size:24.8401px;font-family:Arial, sans-serif;fill:#000000;stroke-width:2.48401"
-             id="text19"
-             transform="scale(1.0999717,0.90911428)"><tspan
-               style="fill:#ffffff;fill-opacity:1"
-               id="tspan27">Disc</tspan></text>
-          <text
-             x="735.7486"
-             y="188.71181"
-             text-anchor="middle"
-             alignment-baseline="middle"
-             style="font-weight:bold;font-size:14.9225px;font-family:Arial, sans-serif;fill:#000000;stroke-width:1.49225"
-             id="text20"
-             transform="scale(0.83533562,1.1971236)">Download</text>
-          <text
-             x="534.08826"
-             y="250.88243"
-             text-anchor="middle"
-             alignment-baseline="middle"
-             style="font-weight:bold;font-size:10px;font-family:Arial, sans-serif;fill:#000000"
-             id="text21">Other</text>
-          <text
-             x="1029.86"
-             y="128.79453"
-             text-anchor="end"
-             alignment-baseline="middle"
-             style="font-weight:bold;font-size:15.8847px;font-family:Arial, sans-serif;fill:#000000;stroke-width:1.58847"
-             id="text22"
-             transform="scale(0.75736569,1.3203661)">Streaming</text>
-          <text
-             x="95.159454"
-             y="248.95488"
-             text-anchor="middle"
-             alignment-baseline="middle"
-             style="font-weight:bold;font-size:14.6771px;font-family:Arial, sans-serif;fill:#000000;stroke-width:1.46771"
-             id="text23"
-             transform="scale(1.1213811,0.89175751)"><tspan
-               style="fill:#fdfdfd;fill-opacity:1"
-               id="tspan28">Vinyl</tspan></text>
+          <text x="327.2" y="227.2" dy="0.35em" text-anchor="middle" style="font-weight:bold;font-size:18px;font-family:Arial, sans-serif;fill:#ffffff">Tape</text>
+          <text x="459.2" y="132.0" dy="0.35em" text-anchor="middle" style="font-weight:bold;font-size:18px;font-family:Arial, sans-serif;fill:#ffffff">Disc</text>
+          <text x="610.0" y="225.0" dy="0.35em" text-anchor="middle" style="font-weight:bold;font-size:16px;font-family:Arial, sans-serif;fill:#000000">Download</text>
+          <text x="525.5" y="246.8" dy="0.35em" text-anchor="middle" style="font-weight:bold;font-size:9px;font-family:Arial, sans-serif;fill:#000000">Other</text>
+          <text x="748.8" y="165.8" dy="0.35em" text-anchor="middle" style="font-weight:bold;font-size:12px;font-family:Arial, sans-serif;fill:#ffffff">Streaming</text>
+          <text x="101.8" y="217.8" dy="0.35em" text-anchor="middle" style="font-weight:bold;font-size:18px;font-family:Arial, sans-serif;fill:#ffffff">Vinyl</text>
         </g>
       </g>
       <text
@@ -360,16 +279,6 @@
          y="4"
          style="font-family: Arial, sans-serif; font-size: 12px; fill: black; font-weight: bold; dominant-baseline: hanging;"
          id="text24" />
-      <text
-         x="210.03076"
-         y="251.6031"
-         text-anchor="middle"
-         alignment-baseline="middle"
-         style="font-weight:bold;font-size:14.6771px;font-family:Arial, sans-serif;fill:#000000;stroke-width:1.46771"
-         id="text23-52"
-         transform="scale(1.1213811,0.8917575)"><tspan
-           style="fill:#fdfdfd;fill-opacity:1"
-           id="tspan28-7">Tape</tspan></text>
     </g>
   </g>
   <text
