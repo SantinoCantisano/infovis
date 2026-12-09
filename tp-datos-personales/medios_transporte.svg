@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="900"
+   height="550"
+   version="1.1"
+   id="svg25"
+   sodipodi:docname="medios_transporte.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs25" />
+  <sodipodi:namedview
+     id="namedview25"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="1.23"
+     inkscape:cx="473.98374"
+     inkscape:cy="236.17886"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg25" />
+  <g
+     transform="translate(25,30)"
+     id="visualization">
+    <g
+       id="g7">
+      <rect
+         x="0"
+         y="27"
+         height="173.3064"
+         width="14"
+         fill="#000000"
+         id="rect1"
+         style="display:inline">
+        <title
+           id="title1">Antes del trabajo · 421 min por semana: 421</title>
+      </rect>
+      <rect
+         x="836"
+         y="-2.8421709e-14"
+         height="213.23685"
+         width="14"
+         fill="black"
+         id="rect2"
+         style="display:inline;fill:#ff3224;fill-opacity:1">
+        <title
+           id="title2">Caminando · 251 → 267 min: 518</title>
+      </rect>
+      <rect
+         x="836"
+         y="231.23684210526315"
+         height="69.56954887218043"
+         width="14"
+         fill="black"
+         id="rect3"
+         style="fill:#ee7fac;fill-opacity:1">
+        <title
+           id="title3">Auto · 57 → 112 min: 169</title>
+      </rect>
+      <rect
+         x="836"
+         y="318.8063909774436"
+         height="53.926691729323295"
+         width="14"
+         fill="black"
+         id="rect4"
+         style="fill:#f2a600;fill-opacity:1">
+        <title
+           id="title4">Subte · 71 → 60 min: 131</title>
+      </rect>
+      <rect
+         x="836"
+         y="390.73309"
+         height="41.577068"
+         width="14"
+         fill="black"
+         id="rect5"
+         style="display:inline;fill:#008a17;fill-opacity:1">
+        <title
+           id="title5">Colectivo · 42 → 59 min: 101</title>
+      </rect>
+      <rect
+         x="0"
+         y="218.3064"
+         height="264.6936"
+         width="14"
+         fill="#000000"
+         id="rect6"
+         style="display:inline">
+        <title
+           id="title6">Con trabajo · 643 min por semana: 643</title>
+      </rect>
+      <rect
+         x="836"
+         y="450.31015"
+         height="59.68985"
+         width="14"
+         fill="black"
+         id="rect7"
+         style="display:inline;fill:#257de0;fill-opacity:1">
+        <title
+           id="title7">Tren · 0 → 145 min: 145</title>
+      </rect>
+    </g>
+    <g
+       fill="none"
+       stroke-opacity="0.75"
+       id="g17">
+      <g
+         style="mix-blend-mode: normal;"
+         id="g8">
+        <path
+           d="m 14,78.662594 c 404.68069,0 410.90284,-26.176081 803.33057,-26.981048 4.01064,-0.0082 8.06162,-0.0138 12.15378,-0.01667 2.16036,-0.0015 4.33221,-0.0023 6.51565,-0.0023"
+           stroke="#1f77b4"
+           stroke-width="103.325"
+           id="path7"
+           style="stroke:#ff3d0b;stroke-opacity:1"
+           sodipodi:nodetypes="cssc" />
+        <title
+           id="title8">Antes del trabajo · 421 min por semana → Caminando · 251 → 267 min: 251</title>
+      </g>
+      <g
+         style="mix-blend-mode: normal;"
+         id="g9">
+        <path
+           d="M14,142.05733082706766C425,142.05733082706766,425,242.968984962406,836,242.968984962406"
+           stroke="#1f77b4"
+           stroke-width="23.464285714285715"
+           id="path8"
+           style="stroke:#ee7fac;stroke-opacity:1" />
+        <title
+           id="title9">Antes del trabajo · 421 min por semana → Auto · 57 → 112 min: 57</title>
+      </g>
+      <g
+         style="mix-blend-mode: normal;"
+         id="g10">
+        <path
+           d="M14,168.4031954887218C425,168.4031954887218,425,333.42011278195486,836,333.42011278195486"
+           stroke="#1f77b4"
+           stroke-width="29.227443609022558"
+           id="path9"
+           style="stroke:#f2a600;stroke-opacity:1" />
+        <title
+           id="title10">Antes del trabajo · 421 min por semana → Subte · 71 → 60 min: 71</title>
+      </g>
+      <g
+         style="mix-blend-mode: normal;"
+         id="g11">
+        <path
+           d="M14,191.66165413533832C425,191.66165413533832,425,399.37781954887214,836,399.37781954887214"
+           stroke="#1f77b4"
+           stroke-width="17.289473684210527"
+           id="path10"
+           style="stroke:#008a17;stroke-opacity:1" />
+        <title
+           id="title11">Antes del trabajo · 421 min por semana → Colectivo · 42 → 59 min: 42</title>
+      </g>
+      <g
+         style="mix-blend-mode: normal;"
+         id="g12">
+        <path
+           d="M14,273.2622180451128C425,273.2622180451128,425,158.28101503759396,836,158.28101503759396"
+           stroke="#ff7f0e"
+           stroke-width="109.91165413533835"
+           id="path11"
+           style="stroke:#ff3d0b;stroke-opacity:1" />
+        <title
+           id="title12">Con trabajo · 643 min por semana → Caminando · 251 → 267 min: 267</title>
+      </g>
+      <g
+         style="mix-blend-mode: normal;"
+         id="g13">
+        <path
+           d="m 14,453.15508 c 411,0 411,27 822,27"
+           stroke="#ff7f0e"
+           stroke-width="59.6898"
+           id="path12"
+           style="display:inline;stroke:#257de0;stroke-opacity:1" />
+        <title
+           id="title13">Con trabajo · 643 min por semana → Tren · 0 → 145 min: 145</title>
+      </g>
+      <g
+         style="mix-blend-mode: normal;"
+         id="g14">
+        <path
+           d="M14,351.27067669172936C425,351.27067669172936,425,277.75375939849624,836,277.75375939849624"
+           stroke="#ff7f0e"
+           stroke-width="46.10526315789474"
+           id="path13"
+           style="stroke:#ee7fac;stroke-opacity:1" />
+        <title
+           id="title14">Con trabajo · 643 min por semana → Auto · 57 → 112 min: 112</title>
+      </g>
+      <g
+         style="mix-blend-mode: normal;"
+         id="g15">
+        <path
+           d="M14,386.67293233082705C425,386.67293233082705,425,360.38345864661653,836,360.38345864661653"
+           stroke="#ff7f0e"
+           stroke-width="24.69924812030075"
+           id="path14"
+           style="stroke:#f2a600;stroke-opacity:1" />
+        <title
+           id="title15">Con trabajo · 643 min por semana → Subte · 71 → 60 min: 60</title>
+      </g>
+      <g
+         style="mix-blend-mode: normal;"
+         id="g16">
+        <path
+           d="M14,411.16635338345867C425,411.16635338345867,425,420.1663533834586,836,420.1663533834586"
+           stroke="#ff7f0e"
+           stroke-width="24.287593984962406"
+           id="path15"
+           style="stroke:#008a17;stroke-opacity:1" />
+        <title
+           id="title16">Con trabajo · 643 min por semana → Colectivo · 42 → 59 min: 59</title>
+      </g>
+    </g>
+    <g
+       id="g23">
+      <text
+         x="18"
+         y="113.6531954887218"
+         text-anchor="start"
+         id="text17"><tspan
+           alignment-baseline="middle"
+           x="18"
+           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold;"
+           id="tspan17">Antes del trabajo · 421 min por semana</tspan></text>
+      <text
+         x="832"
+         y="106.61842105263156"
+         text-anchor="end"
+         id="text18"><tspan
+           alignment-baseline="middle"
+           x="832"
+           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold;"
+           id="tspan18">Caminando · 251 → 267 min</tspan></text>
+      <text
+         x="832"
+         y="266.02161654135335"
+         text-anchor="end"
+         id="text19"><tspan
+           alignment-baseline="middle"
+           x="832"
+           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold;"
+           id="tspan19">Auto · 57 → 112 min</tspan></text>
+      <text
+         x="832"
+         y="345.7697368421052"
+         text-anchor="end"
+         id="text20"><tspan
+           alignment-baseline="middle"
+           x="832"
+           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold;"
+           id="tspan20">Subte · 71 → 60 min</tspan></text>
+      <text
+         x="832"
+         y="411.52161654135335"
+         text-anchor="end"
+         id="text21"><tspan
+           alignment-baseline="middle"
+           x="832"
+           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold;"
+           id="tspan21">Colectivo · 42 → 59 min</tspan></text>
+      <text
+         x="18"
+         y="350.65319548872185"
+         text-anchor="start"
+         id="text22"><tspan
+           alignment-baseline="middle"
+           x="18"
+           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold;"
+           id="tspan22">Con trabajo · 643 min por semana</tspan></text>
+      <text
+         x="832"
+         y="480.15507518796994"
+         text-anchor="end"
+         id="text23"><tspan
+           alignment-baseline="middle"
+           x="832"
+           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold;"
+           id="tspan23">Tren · 0 → 145 min</tspan></text>
+    </g>
+    <g
+       id="g25">
+      <text
+         x="7"
+         y="23"
+         text-anchor="middle"
+         style="font-family: Arial, sans-serif; font-size: 12px; fill: rgb(123, 123, 123); font-weight: bold;"
+         id="text24">periodo</text>
+      <text
+         x="843"
+         y="-4.000000000000028"
+         text-anchor="middle"
+         style="font-family: Arial, sans-serif; font-size: 12px; fill: rgb(123, 123, 123); font-weight: bold;"
+         id="text25">medio</text>
+    </g>
+  </g>
+</svg>
