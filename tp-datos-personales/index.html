@@ -1,9 +1,55 @@
-<div style="min-height:811px" id="datawrapper-vis-EocuC"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/EocuC/embed.js" charset="utf-8" data-target="#datawrapper-vis-EocuC"></script><noscript><img src="https://datawrapper.dwcdn.net/EocuC/full.png" alt="¿Cómo cambiaron mis ubicaciones con mi nuevo trabajo? (Symbol map)" /></noscript></div>
-<div class="flourish-embed flourish-chart" data-src="visualisation/31202407"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31202407/thumbnail" width="100%" alt="chart visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31202407"><a href="https://public.flourish.studio/visualisation/31202407/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31202407/visualisation.json?ref=embed-script</a></div>
-<section>
-  <h2>¿Cómo se reparte mi tiempo de viaje en una semana?</h2>
-  <p>Semana típica, en minutos por medio de transporte.</p>
-  <div class="grafico">
-    <img src="medios_transporte.svg" alt="Diagrama alluvial de minutos por semana en cada medio de transporte, antes y con trabajo" style="width:100%">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Antes y después del trabajo · Visualización de datos personales</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #191919; background: #fff; line-height: 1.6; }
+    main { max-width: 900px; margin: 0 auto; padding: 40px 20px 80px; }
+    .bloque { margin-top: 56px; }
+    .bloque:first-child { margin-top: 0; }
+    section h2 { font-size: 1.35rem; margin: 0 0 8px; }
+    section p { color: #333; margin: 0 0 20px; }
+  </style>
+</head>
+<body>
+<main>
+
+  <!-- 1. DataWrapper: ¿dónde? -->
+  <div class="bloque">
+    <div style="min-height:811px" id="datawrapper-vis-EocuC"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/EocuC/embed.js" charset="utf-8" data-target="#datawrapper-vis-EocuC"></script><noscript><img src="https://datawrapper.dwcdn.net/EocuC/full.png" alt="¿Cómo cambiaron mis ubicaciones con mi nuevo trabajo? (Symbol map)" /></noscript></div>
   </div>
-</section>
+
+  <!-- 2. Flourish: ¿cuánto tiempo, en promedio? -->
+  <div class="bloque">
+    <div class="flourish-embed flourish-chart" data-src="visualisation/31202407"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31202407/thumbnail" width="100%" alt="chart visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31202407"><a href="https://public.flourish.studio/visualisation/31202407/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31202407/visualisation.json?ref=embed-script</a></div>
+  </div>
+
+  <!-- 3. Tableau: ¿cómo fue cada día? -->
+  <div class="bloque">
+    <div class='tableauPlaceholder' id='viz1797372093322' style='position: relative'><noscript><a href='#'><img alt='¿Cómo fue cada uno de mis días? Cada fila es un día real (9&#47;9 al 7&#47;12&#47;2026), de 0 a 24 h, coloreado según dónde estaba. Empecé a trabajar el 2&#47;11.' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Cm&#47;Cmofuecadaunodemisdas&#47;Misdas&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz' style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Cmofuecadaunodemisdas&#47;Misdas' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Cm&#47;Cmofuecadaunodemisdas&#47;Misdas&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>
+    <script type='text/javascript'>
+      var divElement = document.getElementById('viz1797372093322');
+      var vizElement = divElement.getElementsByTagName('object')[0];
+      vizElement.style.width = '100%';
+      // 90 filas (una por día): necesita más alto que el 4:3 por defecto
+      vizElement.style.height = Math.max(divElement.offsetWidth * 1.25, 950) + 'px';
+      var scriptElement = document.createElement('script');
+      scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+      vizElement.parentNode.insertBefore(scriptElement, vizElement);
+    </script>
+  </div>
+
+  <!-- 4. RAWGraphs: ¿cómo me muevo? -->
+  <section class="bloque">
+    <h2>¿Cómo se reparte mi tiempo de viaje en una semana?</h2>
+    <p>Semana típica, en minutos por medio de transporte.</p>
+    <div class="grafico">
+      <img src="medios_transporte.svg" alt="Diagrama alluvial de minutos por semana en cada medio de transporte, antes y con trabajo" style="width:100%">
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
