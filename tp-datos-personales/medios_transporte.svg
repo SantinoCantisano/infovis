@@ -9,7 +9,7 @@
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
+   xmlns:svg="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
   <defs
      id="defs25" />
   <sodipodi:namedview
@@ -54,7 +54,7 @@
          width="14"
          fill="black"
          id="rect2"
-         style="display:inline;fill:#ff3224;fill-opacity:1">
+         style="display:inline;fill:#ffe066;fill-opacity:1">
         <title
            id="title2">Caminando · 251 → 267 min: 518</title>
       </rect>
@@ -65,7 +65,7 @@
          width="14"
          fill="black"
          id="rect3"
-         style="fill:#ee7fac;fill-opacity:1">
+         style="fill:#6a040f;fill-opacity:1">
         <title
            id="title3">Auto · 57 → 112 min: 169</title>
       </rect>
@@ -76,7 +76,7 @@
          width="14"
          fill="black"
          id="rect4"
-         style="fill:#f2a600;fill-opacity:1">
+         style="fill:#f25c05;fill-opacity:1">
         <title
            id="title4">Subte · 71 → 60 min: 131</title>
       </rect>
@@ -87,7 +87,7 @@
          width="14"
          fill="black"
          id="rect5"
-         style="display:inline;fill:#008a17;fill-opacity:1">
+         style="display:inline;fill:#ffaa00;fill-opacity:1">
         <title
            id="title5">Colectivo · 42 → 59 min: 101</title>
       </rect>
@@ -109,7 +109,7 @@
          width="14"
          fill="black"
          id="rect7"
-         style="display:inline;fill:#257de0;fill-opacity:1">
+         style="display:inline;fill:#c81d25;fill-opacity:1">
         <title
            id="title7">Tren · 0 → 145 min: 145</title>
       </rect>
@@ -126,7 +126,7 @@
            stroke="#1f77b4"
            stroke-width="103.325"
            id="path7"
-           style="stroke:#ff3d0b;stroke-opacity:1"
+           style="stroke:#ffe066;stroke-opacity:1"
            sodipodi:nodetypes="cssc" />
         <title
            id="title8">Antes del trabajo · 421 min por semana → Caminando · 251 → 267 min: 251</title>
@@ -139,7 +139,7 @@
            stroke="#1f77b4"
            stroke-width="23.464285714285715"
            id="path8"
-           style="stroke:#ee7fac;stroke-opacity:1" />
+           style="stroke:#6a040f;stroke-opacity:1" />
         <title
            id="title9">Antes del trabajo · 421 min por semana → Auto · 57 → 112 min: 57</title>
       </g>
@@ -151,7 +151,7 @@
            stroke="#1f77b4"
            stroke-width="29.227443609022558"
            id="path9"
-           style="stroke:#f2a600;stroke-opacity:1" />
+           style="stroke:#f25c05;stroke-opacity:1" />
         <title
            id="title10">Antes del trabajo · 421 min por semana → Subte · 71 → 60 min: 71</title>
       </g>
@@ -163,7 +163,7 @@
            stroke="#1f77b4"
            stroke-width="17.289473684210527"
            id="path10"
-           style="stroke:#008a17;stroke-opacity:1" />
+           style="stroke:#ffaa00;stroke-opacity:1" />
         <title
            id="title11">Antes del trabajo · 421 min por semana → Colectivo · 42 → 59 min: 42</title>
       </g>
@@ -175,7 +175,7 @@
            stroke="#ff7f0e"
            stroke-width="109.91165413533835"
            id="path11"
-           style="stroke:#ff3d0b;stroke-opacity:1" />
+           style="stroke:#ffe066;stroke-opacity:1" />
         <title
            id="title12">Con trabajo · 643 min por semana → Caminando · 251 → 267 min: 267</title>
       </g>
@@ -187,7 +187,7 @@
            stroke="#ff7f0e"
            stroke-width="59.6898"
            id="path12"
-           style="display:inline;stroke:#257de0;stroke-opacity:1" />
+           style="display:inline;stroke:#c81d25;stroke-opacity:1" />
         <title
            id="title13">Con trabajo · 643 min por semana → Tren · 0 → 145 min: 145</title>
       </g>
@@ -199,7 +199,7 @@
            stroke="#ff7f0e"
            stroke-width="46.10526315789474"
            id="path13"
-           style="stroke:#ee7fac;stroke-opacity:1" />
+           style="stroke:#6a040f;stroke-opacity:1" />
         <title
            id="title14">Con trabajo · 643 min por semana → Auto · 57 → 112 min: 112</title>
       </g>
@@ -211,7 +211,7 @@
            stroke="#ff7f0e"
            stroke-width="24.69924812030075"
            id="path14"
-           style="stroke:#f2a600;stroke-opacity:1" />
+           style="stroke:#f25c05;stroke-opacity:1" />
         <title
            id="title15">Con trabajo · 643 min por semana → Subte · 71 → 60 min: 60</title>
       </g>
@@ -223,7 +223,7 @@
            stroke="#ff7f0e"
            stroke-width="24.287593984962406"
            id="path15"
-           style="stroke:#008a17;stroke-opacity:1" />
+           style="stroke:#ffaa00;stroke-opacity:1" />
         <title
            id="title16">Con trabajo · 643 min por semana → Colectivo · 42 → 59 min: 59</title>
       </g>
@@ -235,63 +235,63 @@
          y="113.6531954887218"
          text-anchor="start"
          id="text17"><tspan
-           alignment-baseline="middle"
+           dy="0.35em"
            x="18"
-           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold;"
+           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold; stroke: white; stroke-width: 2px; paint-order: stroke; stroke-linejoin: round;"
            id="tspan17">Antes del trabajo · 421 min por semana</tspan></text>
       <text
          x="832"
          y="106.61842105263156"
          text-anchor="end"
          id="text18"><tspan
-           alignment-baseline="middle"
+           dy="0.35em"
            x="832"
-           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold;"
+           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold; stroke: white; stroke-width: 2px; paint-order: stroke; stroke-linejoin: round;"
            id="tspan18">Caminando · 251 → 267 min</tspan></text>
       <text
          x="832"
          y="266.02161654135335"
          text-anchor="end"
          id="text19"><tspan
-           alignment-baseline="middle"
+           dy="0.35em"
            x="832"
-           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold;"
+           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold; stroke: white; stroke-width: 2px; paint-order: stroke; stroke-linejoin: round;"
            id="tspan19">Auto · 57 → 112 min</tspan></text>
       <text
          x="832"
          y="345.7697368421052"
          text-anchor="end"
          id="text20"><tspan
-           alignment-baseline="middle"
+           dy="0.35em"
            x="832"
-           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold;"
+           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold; stroke: white; stroke-width: 2px; paint-order: stroke; stroke-linejoin: round;"
            id="tspan20">Subte · 71 → 60 min</tspan></text>
       <text
          x="832"
          y="411.52161654135335"
          text-anchor="end"
          id="text21"><tspan
-           alignment-baseline="middle"
+           dy="0.35em"
            x="832"
-           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold;"
+           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold; stroke: white; stroke-width: 2px; paint-order: stroke; stroke-linejoin: round;"
            id="tspan21">Colectivo · 42 → 59 min</tspan></text>
       <text
          x="18"
          y="350.65319548872185"
          text-anchor="start"
          id="text22"><tspan
-           alignment-baseline="middle"
+           dy="0.35em"
            x="18"
-           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold;"
+           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold; stroke: white; stroke-width: 2px; paint-order: stroke; stroke-linejoin: round;"
            id="tspan22">Con trabajo · 643 min por semana</tspan></text>
       <text
          x="832"
          y="480.15507518796994"
          text-anchor="end"
          id="text23"><tspan
-           alignment-baseline="middle"
+           dy="0.35em"
            x="832"
-           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold;"
+           style="font-family: Arial, sans-serif; font-size: 10px; fill: black; font-weight: bold; stroke: white; stroke-width: 2px; paint-order: stroke; stroke-linejoin: round;"
            id="tspan23">Tren · 0 → 145 min</tspan></text>
     </g>
     <g
@@ -310,4 +310,4 @@
          id="text25">medio</text>
     </g>
   </g>
-</svg>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxZWY2YzJlNi1iN2RhLTQ2N2UtOTk2Zi1hYjE5ZTJhZWRiNGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPQgjD7Im8XR2tMEYJynXP4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjODM3NTRiNS04ZTQ5LTQ5ZDktYThlYi1mOTIzNGE5YzJlNDhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNojeKd7vm6I+ujHoy8lbGgQgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg0Z316nm1HakdypePbpY9YeSnCjkGuHfLWiMWRQtvwdqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMPNDpRbKf04t59PBPjeDMYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINETf056ZHCiA8Hil4lfJQCJwlcmXoDwhuR4egOVE3OFZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSqDZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjFlZjZjMmU2LWI3ZGEtNDY3ZS05OTZmLWFiMTllMmFlZGI0Yy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjJhNTAyMDcxLWMxYjAtNGU2OS1hZTJmLTA0NDNjNWY5MGIwM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDRnfXqebUdqR3Kl49ulj1h5KcKOQa4d8taIxZFC2/B2qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggUQ4w9SuogzYZgzuUi9dRLL1QT6Hf5wunvAW3XGRP8G+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggkuQsnj8hkkB7h2xxrM1BwPOUrU+qmcRLC0LLh2xOWlV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEkmXiOrT4N4R9/o2WI3aaEn/j3KoyHpwwZ79NDqWhzpXeU+3ImHkaemEA3NIWiSxqtJ+unGz7Rcc5H5Rdyub5M=</c2pa:manifest></metadata></svg>
