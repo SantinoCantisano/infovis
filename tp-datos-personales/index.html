@@ -1,55 +1,105 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Antes y después del trabajo · Visualización de datos personales</title>
-  <style>
-    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #191919; background: #fff; line-height: 1.6; }
-    main { max-width: 900px; margin: 0 auto; padding: 40px 20px 80px; }
-    .bloque { margin-top: 56px; }
-    .bloque:first-child { margin-top: 0; }
-    section h2 { font-size: 1.35rem; margin: 0 0 8px; }
-    section p { color: #333; margin: 0 0 20px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antes y después del trabajo · Visualización de datos personales</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--casa:#d6ecff;--oficina:#6c2bd9;--facultad:#00c2a8;--viaje:#ffc400;--otros:#ff5c8a}
+*{box-sizing:border-box}
+img{max-width:100%}
+.ph{display:flex;align-items:center;justify-content:center;border:2px dashed #b9c3d0;border-radius:10px;color:#7a8594;font:500 14px/1.4 system-ui;background:repeating-linear-gradient(45deg,#f6f8fb 0 12px,#eef2f7 12px 24px)}
+.leyenda{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;padding:0;margin:0}
+.leyenda li{display:flex;align-items:center;gap:7px;font-size:.9rem}
+.leyenda i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.barcode{display:flex;gap:2px;height:64px;align-items:stretch;margin-bottom:16px}
+.barcode span{transform:scaleY(0);transform-origin:bottom;animation:crece .6s cubic-bezier(.2,.8,.2,1) forwards;border-radius:2px}
+@keyframes crece{to{transform:scaleY(1)}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.barcode span{animation:none;transform:none}}
+
+body{margin:0;background:#eef6ff;color:#16213a;font-family:Inter,system-ui,sans-serif;line-height:1.6}
+.progreso{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--oficina),var(--otros),var(--viaje),var(--facultad));z-index:10}
+nav{position:sticky;top:0;z-index:5;background:rgba(238,246,255,.85);backdrop-filter:blur(8px);border-bottom:1px solid #d9e8fb}
+nav .wrap{display:flex;gap:22px;align-items:center;height:56px;font:500 .92rem 'Space Grotesk',sans-serif}
+nav a{color:#16213a;text-decoration:none;display:flex;align-items:center;gap:8px;opacity:.75}
+nav a:hover{opacity:1}
+nav a i{width:9px;height:9px;border-radius:50%}
+nav .marca{font-weight:700;margin-right:auto;opacity:1}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+header{padding:72px 0 36px}
+h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(2.4rem,5.5vw,4rem);line-height:1.05;margin:0 0 16px;letter-spacing:-.02em}
+h1 em{font-style:normal;background:linear-gradient(transparent 68%,var(--viaje) 68%,var(--viaje) 92%,transparent 92%)}
+.lead{font-size:1.15rem;color:#3a4763;max-width:680px;margin:0 0 26px}
+.tarjeta-hero{background:#fff;border-radius:20px;padding:22px 24px;box-shadow:0 10px 30px rgba(22,33,58,.07);margin-top:26px}
+.seccion{background:#fff;border-radius:22px;padding:34px 34px 30px;margin:28px 0;box-shadow:0 12px 36px rgba(22,33,58,.08);border-top:6px solid var(--acento)}
+.sec-head{display:flex;gap:10px;align-items:center;margin-bottom:4px}
+.num{font:700 .85rem 'Space Grotesk';background:var(--acento);color:#fff;border-radius:999px;padding:3px 11px}
+#s04 .num{color:#16213a}
+.kicker{font:500 .85rem 'Space Grotesk';color:#5b6884;text-transform:uppercase;letter-spacing:.08em}
+h2{font-family:'Space Grotesk',sans-serif;font-size:1.7rem;margin:.35em 0 .25em}
+.bajada{color:#4a5672;margin:0 0 24px;max-width:700px}
+footer{padding:20px 0 80px;color:#55627e;font-size:.92rem}
+.firma{color:#8793ab}
+
+</style>
 </head>
 <body>
+<div class="progreso" id="progreso"></div>
+<nav><div class="wrap"><a class="marca" href="#top">Antes / después</a><a href="#s01"><i style="background:#6c2bd9"></i>Dónde</a><a href="#s02"><i style="background:#00c2a8"></i>Cuánto</a><a href="#s03"><i style="background:#ff5c8a"></i>Cada día</a><a href="#s04"><i style="background:#ffc400"></i>Movilidad</a></div></nav>
+<div class="wrap" id="top">
+<header>
+<h1>Antes y después del <em>trabajo</em></h1>
+<p class="lead">Tres meses de ubicaciones registradas por Google Maps Timeline permiten observar cómo cambió la rutina a partir del inicio de un nuevo empleo, el 2 de noviembre de 2026. Cada visualización responde una pregunta distinta: dónde, cuánto, cómo fue cada día y cómo fueron los traslados.</p>
+<div class="tarjeta-hero"><div class="barcode" aria-hidden="true"><span style="flex:2;background:#ff5c8a;animation-delay:0ms"></span><span style="flex:3;background:#ffc400;animation-delay:25ms"></span><span style="flex:1;background:#ffc400;animation-delay:50ms"></span><span style="flex:1;background:#d6ecff;animation-delay:75ms"></span><span style="flex:1;background:#ff5c8a;animation-delay:100ms"></span><span style="flex:1;background:#d6ecff;animation-delay:125ms"></span><span style="flex:3;background:#d6ecff;animation-delay:150ms"></span><span style="flex:1;background:#d6ecff;animation-delay:175ms"></span><span style="flex:3;background:#d6ecff;animation-delay:200ms"></span><span style="flex:1;background:#ff5c8a;animation-delay:225ms"></span><span style="flex:1;background:#00c2a8;animation-delay:250ms"></span><span style="flex:3;background:#d6ecff;animation-delay:275ms"></span><span style="flex:1;background:#d6ecff;animation-delay:300ms"></span><span style="flex:1;background:#d6ecff;animation-delay:325ms"></span><span style="flex:1;background:#6c2bd9;animation-delay:350ms"></span><span style="flex:2;background:#00c2a8;animation-delay:375ms"></span><span style="flex:1;background:#d6ecff;animation-delay:400ms"></span><span style="flex:1;background:#d6ecff;animation-delay:425ms"></span><span style="flex:1;background:#00c2a8;animation-delay:450ms"></span><span style="flex:1;background:#d6ecff;animation-delay:475ms"></span><span style="flex:3;background:#ffc400;animation-delay:500ms"></span><span style="flex:3;background:#00c2a8;animation-delay:525ms"></span><span style="flex:3;background:#d6ecff;animation-delay:550ms"></span><span style="flex:1;background:#ffc400;animation-delay:575ms"></span><span style="flex:1;background:#d6ecff;animation-delay:600ms"></span><span style="flex:2;background:#6c2bd9;animation-delay:625ms"></span><span style="flex:2;background:#ffc400;animation-delay:650ms"></span><span style="flex:2;background:#6c2bd9;animation-delay:675ms"></span><span style="flex:1;background:#d6ecff;animation-delay:700ms"></span><span style="flex:3;background:#d6ecff;animation-delay:725ms"></span><span style="flex:2;background:#d6ecff;animation-delay:750ms"></span><span style="flex:3;background:#d6ecff;animation-delay:775ms"></span><span style="flex:1;background:#ffc400;animation-delay:800ms"></span><span style="flex:2;background:#d6ecff;animation-delay:825ms"></span><span style="flex:2;background:#6c2bd9;animation-delay:850ms"></span><span style="flex:3;background:#d6ecff;animation-delay:875ms"></span><span style="flex:1;background:#ff5c8a;animation-delay:900ms"></span><span style="flex:3;background:#00c2a8;animation-delay:925ms"></span><span style="flex:1;background:#d6ecff;animation-delay:950ms"></span><span style="flex:2;background:#00c2a8;animation-delay:975ms"></span><span style="flex:3;background:#d6ecff;animation-delay:1000ms"></span><span style="flex:3;background:#ff5c8a;animation-delay:1025ms"></span><span style="flex:2;background:#d6ecff;animation-delay:1050ms"></span><span style="flex:3;background:#d6ecff;animation-delay:1075ms"></span><span style="flex:1;background:#6c2bd9;animation-delay:1100ms"></span><span style="flex:1;background:#ffc400;animation-delay:1125ms"></span><span style="flex:1;background:#ffc400;animation-delay:1150ms"></span><span style="flex:3;background:#d6ecff;animation-delay:1175ms"></span></div><div style="height:16px"></div><ul class="leyenda"><li><i style="background:#d6ecff"></i>Casa</li><li><i style="background:#6c2bd9"></i>Oficina</li><li><i style="background:#00c2a8"></i>Facultad</li><li><i style="background:#ffc400"></i>Viaje</li><li><i style="background:#ff5c8a"></i>Otros lugares</li></ul></div>
+</header>
 <main>
-
-  <!-- 1. DataWrapper: ¿dónde? -->
-  <div class="bloque">
-    <div style="min-height:811px" id="datawrapper-vis-EocuC"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/EocuC/embed.js" charset="utf-8" data-target="#datawrapper-vis-EocuC"></script><noscript><img src="https://datawrapper.dwcdn.net/EocuC/full.png" alt="¿Cómo cambiaron mis ubicaciones con mi nuevo trabajo? (Symbol map)" /></noscript></div>
-  </div>
-
-  <!-- 2. Flourish: ¿cuánto tiempo, en promedio? -->
-  <div class="bloque">
-    <div class="flourish-embed flourish-chart" data-src="visualisation/31202407"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31202407/thumbnail" width="100%" alt="chart visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31202407"><a href="https://public.flourish.studio/visualisation/31202407/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31202407/visualisation.json?ref=embed-script</a></div>
-  </div>
-
-  <!-- 3. Tableau: ¿cómo fue cada día? -->
-  <div class="bloque">
-    <div class='tableauPlaceholder' id='viz1797372093322' style='position: relative'><noscript><a href='#'><img alt='¿Cómo fue cada uno de mis días? Cada fila es un día real (9&#47;9 al 7&#47;12&#47;2026), de 0 a 24 h, coloreado según dónde estaba. Empecé a trabajar el 2&#47;11.' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Cm&#47;Cmofuecadaunodemisdas&#47;Misdas&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz' style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Cmofuecadaunodemisdas&#47;Misdas' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Cm&#47;Cmofuecadaunodemisdas&#47;Misdas&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>
-    <script type='text/javascript'>
-      var divElement = document.getElementById('viz1797372093322');
-      var vizElement = divElement.getElementsByTagName('object')[0];
-      vizElement.style.width = '100%';
-      // 90 filas (una por día): necesita más alto que el 4:3 por defecto
-      vizElement.style.height = Math.max(divElement.offsetWidth * 1.25, 950) + 'px';
-      var scriptElement = document.createElement('script');
-      scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
-      vizElement.parentNode.insertBefore(scriptElement, vizElement);
-    </script>
-  </div>
-
-  <!-- 4. RAWGraphs: ¿cómo me muevo? -->
-  <section class="bloque">
-    <h2>¿Cómo se reparte mi tiempo de viaje en una semana?</h2>
-    <p>Semana típica, en minutos por medio de transporte.</p>
-    <div class="grafico">
-      <img src="medios_transporte.svg" alt="Diagrama alluvial de minutos por semana en cada medio de transporte, antes y con trabajo" style="width:100%">
-    </div>
-  </section>
-
+<section class="seccion reveal" id="s01" style="--acento:#6c2bd9">
+  <div class="sec-head"><span class="num">01</span><span class="kicker">Dónde</span></div>
+  <h2>¿Dónde transcurre el tiempo?</h2>
+  <p class="bajada">Lugares frecuentes dentro de CABA, clasificados según si aparecieron con el nuevo empleo, dejaron de visitarse o se mantuvieron en ambos períodos.</p>
+  <div class="grafico"><div style="min-height:811px" id="datawrapper-vis-EocuC"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/EocuC/embed.js" charset="utf-8" data-target="#datawrapper-vis-EocuC"></script><noscript><img src="https://datawrapper.dwcdn.net/EocuC/full.png" alt="¿Cómo cambiaron mis ubicaciones con mi nuevo trabajo? (Symbol map)" /></noscript></div></div>
+</section>
+<section class="seccion reveal" id="s02" style="--acento:#00c2a8">
+  <div class="sec-head"><span class="num">02</span><span class="kicker">Cuánto</span></div>
+  <h2>¿Cuánto tiempo se pasa en cada lugar?</h2>
+  <p class="bajada">Promedio de horas por día de la semana, antes y después del cambio. Para el período con trabajo se consideran solo los días presenciales.</p>
+  <div class="grafico"><div class="flourish-embed flourish-chart" data-src="visualisation/31202407"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31202407/thumbnail" width="100%" alt="chart visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31202407"><a href="https://public.flourish.studio/visualisation/31202407/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31202407/visualisation.json?ref=embed-script</a></div></div>
+</section>
+<section class="seccion reveal" id="s03" style="--acento:#ff5c8a">
+  <div class="sec-head"><span class="num">03</span><span class="kicker">Cada día</span></div>
+  <h2>¿Cómo fue cada día?</h2>
+  <p class="bajada">Cada fila corresponde a un día real, de 0 a 24 h. A diferencia del promedio anterior, permite ver la rutina día por día: la presencialidad, el home office y los fines de semana.</p>
+  <div class="grafico"><div class='tableauPlaceholder' id='viz1797372093322' style='position: relative'><noscript><a href='#'><img alt='¿Cómo fue cada uno de mis días? Cada fila es un día real (9&#47;9 al 7&#47;12&#47;2026), de 0 a 24 h, coloreado según dónde estaba. Empecé a trabajar el 2&#47;11.' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Cm&#47;Cmofuecadaunodemisdas&#47;Misdas&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz' style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Cmofuecadaunodemisdas&#47;Misdas' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Cm&#47;Cmofuecadaunodemisdas&#47;Misdas&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>
+      <script type='text/javascript'>
+        var divElement = document.getElementById('viz1797372093322');
+        var vizElement = divElement.getElementsByTagName('object')[0];
+        vizElement.style.width = '100%';
+        vizElement.style.height = Math.max(divElement.offsetWidth * 1.25, 950) + 'px';
+        var scriptElement = document.createElement('script');
+        scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+        vizElement.parentNode.insertBefore(scriptElement, vizElement);
+      </script></div>
+</section>
+<section class="seccion reveal" id="s04" style="--acento:#ffc400">
+  <div class="sec-head"><span class="num">04</span><span class="kicker">Movilidad</span></div>
+  <h2>¿Cómo se reparte el tiempo de viaje en una semana?</h2>
+  <p class="bajada">Semana típica, en minutos por medio de transporte, antes y con trabajo.</p>
+  <div class="grafico"><img src="medios_transporte.svg" alt="Diagrama alluvial de minutos por semana en cada medio de transporte, antes y con trabajo" style="width:100%;display:block"></div>
+</section>
 </main>
+<footer><p><strong>Fuente:</strong> exportación personal de Google Maps Timeline (9/9 al 7/12/2026). <strong>Herramientas:</strong> DataWrapper, Flourish, Tableau Public y RAWGraphs.</p>
+<p><strong>Privacidad:</strong> las ubicaciones se redondearon a ~100 m (~1 km para casa y trabajo) y se eliminaron los identificadores de lugar.</p>
+<p class="firma">Santino Cantisano · Visualización de Datos · Maestría en Ciencia de Datos, ITBA · 2026</p></footer>
+</div>
+<script>
+  // Aparición suave de cada sección al hacer scroll
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } }), {threshold: .12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  const pb=document.getElementById('progreso');addEventListener('scroll',()=>{const h=document.documentElement;pb.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+</script>
 </body>
 </html>
